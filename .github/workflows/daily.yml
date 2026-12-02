@@ -46,3 +46,4 @@ jobs:
             git commit -m "Update apartment transaction data"
             git push
           fi
+
