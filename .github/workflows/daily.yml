@@ -1,30 +1,48 @@
 name: Apartment dashboard data
+
 on:
-  workflow_dispatch:
   schedule:
     - cron: '0 23 * * *'
+  workflow_dispatch:
+
 permissions:
   contents: write
+
 concurrency:
-  group: apt-data
+  group: apartment-dashboard
   cancel-in-progress: false
+
 jobs:
-  report:
+  update:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install requests
-      - run: python monitor.py
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Collect apartment transactions
         env:
           MOLIT_KEY: ${{ secrets.MOLIT_KEY }}
-      - run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/latest.txt data/catalog.txt
-          if ! git diff --cached --quiet; then
-            git commit -m 'Update apartment data'
+          MOLIT_PRESALE_KEY: ${{ secrets.MOLIT_PRESALE_KEY }}
+        run: python monitor.py
+
+      - name: Commit and push data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Update apartment transaction data"
             git push
           fi
