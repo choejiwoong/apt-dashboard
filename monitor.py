@@ -9,7 +9,7 @@ for code in sorted({a['code'] for a in config}):
  for month in months:
   page=1
   while True:
-   r=requests.get('https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev',params={'serviceKey':os.environ['MOLIT_KEY'],'LAWD_CD':code,'DEAL_YMD':month,'pageNo':page,'numOfRows':1000},timeout=60); r.raise_for_status()
+   r=requests.get('https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev',params={'serviceKey':os.environ['MOLIT_KEY'].strip(),'LAWD_CD':code,'DEAL_YMD':month,'pageNo':page,'numOfRows':1000},timeout=60); r.raise_for_status()
    import xml.etree.ElementTree as ET
    root=ET.fromstring(r.content)
    if root.findtext('.//resultCode') not in ('00','000','0'): raise RuntimeError('API error: '+str(root.findtext('.//resultMsg')))
