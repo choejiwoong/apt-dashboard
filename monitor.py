@@ -78,9 +78,30 @@ session.mount(
 
 rows = defaultdict(list)
 
-codes = sorted({
-    str(a["code"]) for a in config
-})
+# codes = sorted({
+#     str(a["code"]) for a in config
+# })
+
+BUSAN_CODES = {
+    "26110": "중구",
+    "26140": "서구",
+    "26170": "동구",
+    "26200": "영도구",
+    "26230": "부산진구",
+    "26260": "동래구",
+    "26290": "남구",
+    "26320": "북구",
+    "26350": "해운대구",
+    "26380": "사하구",
+    "26410": "금정구",
+    "26440": "강서구",
+    "26470": "연제구",
+    "26500": "수영구",
+    "26530": "사상구",
+    "26710": "기장군"
+}
+
+codes = sorted(BUSAN_CODES.keys())
 
 total_tasks = len(codes) * len(months)
 completed = 0
