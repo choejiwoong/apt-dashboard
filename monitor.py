@@ -2,6 +2,7 @@ from urllib.parse import unquote
 import os, requests, datetime as dt, statistics, json
 from zoneinfo import ZoneInfo
 from collections import defaultdict
+from pathlib import Path
 now=dt.datetime.now(ZoneInfo('Asia/Seoul')).date()
 config=json.load(open('apartments.json',encoding='utf-8'))
 months=[f'{(now.year*12+now.month-1-i)//12:04d}{(now.year*12+now.month-1-i)%12+1:02d}' for i in range(12)]
@@ -18,6 +19,34 @@ for code in sorted({a['code'] for a in config}):
     d={c.tag:(c.text or '').strip() for c in item}; d['code']=code; rows[code].append(d)
    if page*1000>=int(root.findtext('.//totalCount') or 0): break
    page+=1
+
+catalog = defaultdict(set)
+
+for code, items in rows.items():
+    for d in items:
+        identity = (
+            code,
+            d.get('umdNm', ''),
+            d.get('aptNm', ''),
+            d.get('aptSeq', ''),
+            d.get('jibun', '')
+        )
+        catalog[identity].add(d.get('excluUseAr', ''))
+
+lines = []
+
+for identity, areas in sorted(catalog.items()):
+    lines.append(
+        ' | '.join(identity)
+        + ' | ' + ', '.join(sorted(areas))
+    )
+
+Path("data").mkdir(exist_ok=True)
+
+Path("data/catalog.txt").write_text(
+    "\n".join(lines), encoding="utf-8"
+)
+
 out=[f'국토교통부 API 조회일: {now}; 조회월: {months[-1]}~{months[0]}; 금액 단위 만원']
 for a in config:
  for size in a['sizes']:
