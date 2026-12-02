@@ -15,7 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
 
     steps:
       - name: Checkout repository
@@ -36,6 +36,7 @@ jobs:
         env:
           MOLIT_KEY: ${{ secrets.MOLIT_KEY }}
           MOLIT_PRESALE_KEY: ${{ secrets.MOLIT_PRESALE_KEY }}
+          HISTORY_BUDGET: "64"
         run: python monitor.py
 
       - name: Commit and push data
