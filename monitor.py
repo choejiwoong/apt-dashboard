@@ -1,121 +1,95 @@
+import os
+import re
+import csv
+import time
+import json
+import requests
+import statistics
+import datetime as dt
+import xml.etree.ElementTree as ET
 
-        lines.append("[정상 거래]")
-
-        for r in s["transactions"]:
-
-            dong = r["dong"]
-
-            if dong and dong != "-" and not dong.endswith("동"):
-                dong += "동"
-
-            lines.append(
-                f"{r['date']} | {fmt(r['amount'])} | "
-                f"{r['floor']}층 | {dong} | "
-                f"{r['area']}㎡"
-            )
-
-        lines.append("[계약 해제]")
-
-        for r in s["cancelled_transactions"]:
-
-            lines.append(
-                f"해제 | {r['date']} | "
-                f"{fmt(r['amount'])} | "
-                f"{r['floor']}층 | "
-                f"해제일 {r['cancel_date']}"
-            )
-
-    return "\n".join(lines)
+from urllib.parse import unquote
+from zoneinfo import ZoneInfo
+from collections import defaultdict, Counter
+from pathlib import Path
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 
 # ==========================================
-# 10. 데이터 저장
+# 1. 기본 설정
 # ==========================================
 
-summary = {
-    "updated": now.isoformat(),
-    "period_start_month": months[-1],
-    "period_end_month": months[0],
-    "unit": "만원",
-    "reference": {
-        "label": "수영SK뷰1단지",
-        "purchase_price": PURCHASE_PRICE,
-        "median_90d": base_price,
-        "estimated_purchase_return_pct": purchase_return
-    },
-    "sales": sale_stats,
-    "presales": presale_stats
+BASE_URL = "https://apis.data.go.kr/1613000/"
+
+SALE_URL = (
+    BASE_URL
+    + "RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"
+)
+
+PRESALE_URL = (
+    BASE_URL
+    + "RTMSDataSvcSilvTrade/getRTMSDataSvcSilvTrade"
+)
+
+API_KEY = unquote(os.environ["MOLIT_KEY"].strip()).strip()
+
+PRESALE_KEY = unquote(
+    os.environ.get("MOLIT_PRESALE_KEY", "").strip()
+).strip() or API_KEY
+
+LOOKBACK_MONTHS = 12
+PAGE_SIZE = 1000
+REQUEST_INTERVAL = 0.5
+HIGH_FLOOR = 20
+PURCHASE_PRICE = 52700
+
+BUSAN_CODES = {
+    "26110": "중구",
+    "26140": "서구",
+    "26170": "동구",
+    "26200": "영도구",
+    "26230": "부산진구",
+    "26260": "동래구",
+    "26290": "남구",
+    "26320": "북구",
+    "26350": "해운대구",
+    "26380": "사하구",
+    "26410": "금정구",
+    "26440": "강서구",
+    "26470": "연제구",
+    "26500": "수영구",
+    "26530": "사상구",
+    "26710": "기장군"
 }
 
-outputs = {
-    "catalog.txt": make_catalog(sale_rows),
-    "catalog_presale.txt": make_catalog(presale_rows),
-    "latest.txt": make_report(sale_stats),
-    "presale.txt": make_report(presale_stats),
-    "summary.json": json.dumps(
-        summary,
-        ensure_ascii=False,
-        indent=2
-    )
-}
+now = dt.datetime.now(ZoneInfo("Asia/Seoul")).date()
 
-# 모든 API 수집 및 분석 성공 이후 임시 파일 생성
-for filename, content in outputs.items():
+with open("apartments.json", encoding="utf-8") as f:
+    config = json.load(f)
 
-    (data_dir / (filename + ".tmp")).write_text(
-        content,
-        encoding="utf-8"
-    )
-
-
-# 부산 전체 실거래 원본 CSV 생성
-
-all_rows = [
-    d
-    for source in (sale_rows, presale_rows)
-    for items in source.values()
-    for d in items
+months = [
+    f"{(now.year * 12 + now.month - 1 - i) // 12:04d}"
+    f"{(now.year * 12 + now.month - 1 - i) % 12 + 1:02d}"
+    for i in range(LOOKBACK_MONTHS)
 ]
 
-fieldnames = sorted({
-    k
-    for d in all_rows
-    for k in d.keys()
-})
-
-csv_tmp = data_dir / "transactions.csv.tmp"
-
-with open(
-    csv_tmp,
-    "w",
-    encoding="utf-8-sig",
-    newline=""
-) as f:
-
-    writer = csv.DictWriter(
-        f,
-        fieldnames=fieldnames or ["code", "kind"]
-    )
-
-    writer.writeheader()
-    writer.writerows(all_rows)
+data_dir = Path("data")
+data_dir.mkdir(exist_ok=True)
 
 
-# 모든 임시 파일 생성 성공 후 최종 파일 교체
+# ==========================================
+# 2. API 재시도 설정
+# ==========================================
 
-for filename in outputs:
+session = requests.Session()
 
-    (data_dir / (filename + ".tmp")).replace(
-        data_dir / filename
-    )
-
-csv_tmp.replace(data_dir / "transactions.csv")
-
-print("=" * 50)
-print("데이터 수집 완료")
-print(f"조회일: {now}")
-print(f"일반매매: {sum(map(len, sale_rows.values()))}건")
-print(f"분양권: {sum(map(len, presale_rows.values()))}건")
-print(f"수영SK뷰 90일 중위가격: {base_price}")
-print("모든 데이터 저장 완료")
-print("=" * 50)
+retry = Retry(
+    total=5,
+    connect=5,
+    read=5,
+    backoff_factor=3,
+    status_forcelist=[429, 500, 502, 503, 504],
+    allowed_methods=["GET"],
+    respect_retry_after_header=True
+)
