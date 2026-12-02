@@ -1,0 +1,3173 @@
+{
+  "updated": "2026-12-02",
+  "period_start_month": "202601",
+  "period_end_month": "202612",
+  "unit": "만원",
+  "reference": {
+    "label": "수영SK뷰1단지",
+    "purchase_price": 52700,
+    "median_90d": 56500,
+    "estimated_purchase_return_pct": 7.21
+  },
+  "sales": [
+    {
+      "label": "수영SK뷰1단지",
+      "code": "26500",
+      "size": 59,
+      "kind": "일반매매",
+      "status": "거래 확인",
+      "count_12m": 33,
+      "count_30d": 0,
+      "count_90d": 5,
+      "median_30d": null,
+      "median_90d": 56500,
+      "peak_12m": 58500,
+      "latest_trade": {
+        "date": "2026-10-22",
+        "amount": 57000,
+        "floor": 21,
+        "dong": "",
+        "area": 59.9694,
+        "cancelled": false,
+        "cancel_date": "",
+        "right_type": "",
+        "apt_name": "수영SKVIEW1단지"
+      },
+      "high_floor_count": 10,
+      "high_floor_median_90d": 57000,
+      "monthly": {
+        "2026-01": {
+          "count": 2,
+          "median": 52000.0
+        },
+        "2026-02": {
+          "count": 4,
+          "median": 52600.0
+        },
+        "2026-03": {
+          "count": 3,
+          "median": 52500
+        },
+        "2026-04": {
+          "count": 3,
+          "median": 55000
+        },
+        "2026-05": {
+          "count": 4,
+          "median": 54750.0
+        },
+        "2026-06": {
+          "count": 5,
+          "median": 55000
+        },
+        "2026-07": {
+          "count": 4,
+          "median": 54700.0
+        },
+        "2026-08": {
+          "count": 2,
+          "median": 53900.0
+        },
+        "2026-09": {
+          "count": 2,
+          "median": 56250.0
+        },
+        "2026-10": {
+          "count": 4,
+          "median": 56750.0
+        }
+      },
+      "cancelled_count": 2,
+      "transactions": [
+        {
+          "date": "2026-10-22",
+          "amount": 57000,
+          "floor": 21,
+          "dong": "",
+          "area": 59.9694,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-10-14",
+          "amount": 58500,
+          "floor": 35,
+          "dong": "",
+          "area": 59.9694,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-10-10",
+          "amount": 54200,
+          "floor": 9,
+          "dong": "",
+          "area": 59.9876,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-10-09",
+          "amount": 56500,
+          "floor": 15,
+          "dong": "",
+          "area": 59.9164,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-09-11",
+          "amount": 56000,
+          "floor": 22,
+          "dong": "",
+          "area": 59.9694,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-09-02",
+          "amount": 56500,
+          "floor": 17,
+          "dong": "102동",
+          "area": 59.9164,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-08-14",
+          "amount": 55800,
+          "floor": 31,
+          "dong": "106동",
+          "area": 59.9694,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-08-14",
+          "amount": 52000,
+          "floor": 4,
+          "dong": "",
+          "area": 59.9876,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-07-18",
+          "amount": 54900,
+          "floor": 19,
+          "dong": "101동",
+          "area": 59.9694,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-07-16",
+          "amount": 54500,
+          "floor": 17,
+          "dong": "101동",
+          "area": 59.9694,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-07-06",
+          "amount": 48000,
+          "floor": 1,
+          "dong": "101동",
+          "area": 59.9876,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-07-02",
+          "amount": 55500,
+          "floor": 27,
+          "dong": "104동",
+          "area": 59.9642,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-06-23",
+          "amount": 57000,
+          "floor": 31,
+          "dong": "106동",
+          "area": 59.9164,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-06-13",
+          "amount": 55000,
+          "floor": 13,
+          "dong": "101동",
+          "area": 59.9164,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-06-11",
+          "amount": 52000,
+          "floor": 3,
+          "dong": "104동",
+          "area": 59.9642,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-06-10",
+          "amount": 56000,
+          "floor": 29,
+          "dong": "106동",
+          "area": 59.9164,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-06-06",
+          "amount": 54500,
+          "floor": 15,
+          "dong": "101동",
+          "area": 59.9876,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-05-27",
+          "amount": 53000,
+          "floor": 6,
+          "dong": "106동",
+          "area": 59.9164,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-05-12",
+          "amount": 54000,
+          "floor": 24,
+          "dong": "104동",
+          "area": 59.9642,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-05-11",
+          "amount": 55800,
+          "floor": 18,
+          "dong": "106동",
+          "area": 59.9694,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-05-02",
+          "amount": 55500,
+          "floor": 12,
+          "dong": "106동",
+          "area": 59.9164,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-04-24",
+          "amount": 55000,
+          "floor": 9,
+          "dong": "106동",
+          "area": 59.9164,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-04-04",
+          "amount": 51800,
+          "floor": 4,
+          "dong": "102동",
+          "area": 59.9694,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-04-03",
+          "amount": 56500,
+          "floor": 11,
+          "dong": "102동",
+          "area": 59.9876,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-03-28",
+          "amount": 52500,
+          "floor": 11,
+          "dong": "101동",
+          "area": 59.9164,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-03-07",
+          "amount": 53700,
+          "floor": 18,
+          "dong": "102동",
+          "area": 59.9694,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-03-02",
+          "amount": 52000,
+          "floor": 12,
+          "dong": "106동",
+          "area": 59.9694,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-02-28",
+          "amount": 55000,
+          "floor": 32,
+          "dong": "106동",
+          "area": 59.9694,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-02-27",
+          "amount": 52700,
+          "floor": 24,
+          "dong": "104동",
+          "area": 59.9642,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-02-07",
+          "amount": 52500,
+          "floor": 15,
+          "dong": "101동",
+          "area": 59.9694,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-02-07",
+          "amount": 52000,
+          "floor": 14,
+          "dong": "106동",
+          "area": 59.9164,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-01-24",
+          "amount": 51000,
+          "floor": 19,
+          "dong": "104동",
+          "area": 59.9642,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-01-12",
+          "amount": 53000,
+          "floor": 7,
+          "dong": "101동",
+          "area": 59.9876,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        }
+      ],
+      "cancelled_transactions": [
+        {
+          "date": "2026-06-23",
+          "amount": 57000,
+          "floor": 31,
+          "dong": "",
+          "area": 59.9164,
+          "cancelled": true,
+          "cancel_date": "26.06.30",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        },
+        {
+          "date": "2026-04-03",
+          "amount": 56500,
+          "floor": 11,
+          "dong": "",
+          "area": 59.9876,
+          "cancelled": true,
+          "cancel_date": "26.06.09",
+          "right_type": "",
+          "apt_name": "수영SKVIEW1단지"
+        }
+      ],
+      "price_gap": 0,
+      "base_price_ratio": 100.0,
+      "base_vs_target_ratio": 100.0,
+      "drawdown_from_peak": -3.42
+    },
+    {
+      "label": "남천더샵프레스티지",
+      "code": "26500",
+      "size": 59,
+      "kind": "일반매매",
+      "status": "거래 확인",
+      "count_12m": 18,
+      "count_30d": 2,
+      "count_90d": 7,
+      "median_30d": 94700.0,
+      "median_90d": 97000,
+      "peak_12m": 100000,
+      "latest_trade": {
+        "date": "2026-11-14",
+        "amount": 89400,
+        "floor": 2,
+        "dong": "107",
+        "area": 59.1813,
+        "cancelled": false,
+        "cancel_date": "",
+        "right_type": "",
+        "apt_name": "더샵남천프레스티지"
+      },
+      "high_floor_count": 6,
+      "high_floor_median_90d": 100000,
+      "monthly": {
+        "2026-01": {
+          "count": 1,
+          "median": 94500
+        },
+        "2026-03": {
+          "count": 2,
+          "median": 92000.0
+        },
+        "2026-04": {
+          "count": 2,
+          "median": 92500.0
+        },
+        "2026-05": {
+          "count": 1,
+          "median": 95000
+        },
+        "2026-06": {
+          "count": 3,
+          "median": 95000
+        },
+        "2026-07": {
+          "count": 2,
+          "median": 94250.0
+        },
+        "2026-09": {
+          "count": 3,
+          "median": 94300
+        },
+        "2026-10": {
+          "count": 2,
+          "median": 97750.0
+        },
+        "2026-11": {
+          "count": 2,
+          "median": 94700.0
+        }
+      },
+      "cancelled_count": 2,
+      "transactions": [
+        {
+          "date": "2026-11-14",
+          "amount": 89400,
+          "floor": 2,
+          "dong": "107",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-11-11",
+          "amount": 100000,
+          "floor": 21,
+          "dong": "",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-10-18",
+          "amount": 97000,
+          "floor": 17,
+          "dong": "107",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-10-12",
+          "amount": 98500,
+          "floor": 17,
+          "dong": "",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-09-29",
+          "amount": 94300,
+          "floor": 7,
+          "dong": "",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-09-07",
+          "amount": 89500,
+          "floor": 2,
+          "dong": "104",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-09-05",
+          "amount": 97500,
+          "floor": 15,
+          "dong": "",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-07-03",
+          "amount": 90000,
+          "floor": 7,
+          "dong": "107",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-07-01",
+          "amount": 98500,
+          "floor": 29,
+          "dong": "",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-06-20",
+          "amount": 96500,
+          "floor": 20,
+          "dong": "107",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-06-20",
+          "amount": 95000,
+          "floor": 18,
+          "dong": "104",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-06-06",
+          "amount": 94700,
+          "floor": 9,
+          "dong": "104",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-05-15",
+          "amount": 95000,
+          "floor": 26,
+          "dong": "107",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-04-25",
+          "amount": 95000,
+          "floor": 24,
+          "dong": "107",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-04-25",
+          "amount": 90000,
+          "floor": 11,
+          "dong": "104",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-03-28",
+          "amount": 91500,
+          "floor": 13,
+          "dong": "",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-03-27",
+          "amount": 92500,
+          "floor": 16,
+          "dong": "104",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-01-26",
+          "amount": 94500,
+          "floor": 23,
+          "dong": "107",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        }
+      ],
+      "cancelled_transactions": [
+        {
+          "date": "2026-09-05",
+          "amount": 97500,
+          "floor": 15,
+          "dong": "",
+          "area": 59.1813,
+          "cancelled": true,
+          "cancel_date": "26.09.18",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-04-25",
+          "amount": 95000,
+          "floor": 24,
+          "dong": "",
+          "area": 59.1813,
+          "cancelled": true,
+          "cancel_date": "26.06.08",
+          "right_type": "",
+          "apt_name": "더샵남천프레스티지"
+        }
+      ],
+      "price_gap": 40500,
+      "base_price_ratio": 171.68,
+      "base_vs_target_ratio": 58.25,
+      "drawdown_from_peak": -3.0
+    },
+    {
+      "label": "대연푸르지오써밋",
+      "code": "26290",
+      "size": 59,
+      "kind": "일반매매",
+      "status": "거래 확인",
+      "count_12m": 35,
+      "count_30d": 2,
+      "count_90d": 7,
+      "median_30d": 103500.0,
+      "median_90d": 105000,
+      "peak_12m": 107500,
+      "latest_trade": {
+        "date": "2026-11-17",
+        "amount": 105000,
+        "floor": 7,
+        "dong": "",
+        "area": 59.8917,
+        "cancelled": false,
+        "cancel_date": "",
+        "right_type": "",
+        "apt_name": "더비치푸르지오써밋"
+      },
+      "high_floor_count": 17,
+      "high_floor_median_90d": 103750.0,
+      "monthly": {
+        "2026-01": {
+          "count": 5,
+          "median": 96000
+        },
+        "2026-02": {
+          "count": 4,
+          "median": 103000.0
+        },
+        "2026-03": {
+          "count": 1,
+          "median": 102000
+        },
+        "2026-04": {
+          "count": 5,
+          "median": 102700
+        },
+        "2026-05": {
+          "count": 3,
+          "median": 103700
+        },
+        "2026-06": {
+          "count": 3,
+          "median": 103500
+        },
+        "2026-07": {
+          "count": 2,
+          "median": 105750.0
+        },
+        "2026-08": {
+          "count": 5,
+          "median": 103500
+        },
+        "2026-09": {
+          "count": 3,
+          "median": 105000
+        },
+        "2026-10": {
+          "count": 2,
+          "median": 105750.0
+        },
+        "2026-11": {
+          "count": 2,
+          "median": 103500.0
+        }
+      },
+      "cancelled_count": 0,
+      "transactions": [
+        {
+          "date": "2026-11-17",
+          "amount": 105000,
+          "floor": 7,
+          "dong": "",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-11-06",
+          "amount": 102000,
+          "floor": 7,
+          "dong": "",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-10-06",
+          "amount": 104000,
+          "floor": 16,
+          "dong": "",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-10-02",
+          "amount": 107500,
+          "floor": 24,
+          "dong": "",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-09-24",
+          "amount": 105000,
+          "floor": 11,
+          "dong": "",
+          "area": 59.9372,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-09-18",
+          "amount": 105000,
+          "floor": 15,
+          "dong": "",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-09-14",
+          "amount": 100000,
+          "floor": 24,
+          "dong": "106동",
+          "area": 59.9372,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-08-25",
+          "amount": 107500,
+          "floor": 38,
+          "dong": "105동",
+          "area": 59.9372,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-08-20",
+          "amount": 104500,
+          "floor": 21,
+          "dong": "",
+          "area": 59.8515,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-08-14",
+          "amount": 102000,
+          "floor": 18,
+          "dong": "105동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-08-13",
+          "amount": 103500,
+          "floor": 31,
+          "dong": "105동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-08-02",
+          "amount": 98000,
+          "floor": 2,
+          "dong": "105동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-07-28",
+          "amount": 107000,
+          "floor": 24,
+          "dong": "105동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-07-28",
+          "amount": 104500,
+          "floor": 14,
+          "dong": "",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-06-22",
+          "amount": 103500,
+          "floor": 14,
+          "dong": "107동",
+          "area": 59.9372,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-06-15",
+          "amount": 105000,
+          "floor": 28,
+          "dong": "",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-06-09",
+          "amount": 97950,
+          "floor": 2,
+          "dong": "107동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-05-30",
+          "amount": 103700,
+          "floor": 11,
+          "dong": "107동",
+          "area": 59.9372,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-05-11",
+          "amount": 103000,
+          "floor": 21,
+          "dong": "107동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-05-03",
+          "amount": 104000,
+          "floor": 36,
+          "dong": "107동",
+          "area": 59.9372,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-04-29",
+          "amount": 102700,
+          "floor": 24,
+          "dong": "105동",
+          "area": 59.9372,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-04-24",
+          "amount": 106500,
+          "floor": 27,
+          "dong": "105동",
+          "area": 59.9372,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-04-18",
+          "amount": 103000,
+          "floor": 24,
+          "dong": "107동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-04-16",
+          "amount": 101900,
+          "floor": 24,
+          "dong": "106동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-04-11",
+          "amount": 98000,
+          "floor": 4,
+          "dong": "106동",
+          "area": 59.9372,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-03-19",
+          "amount": 102000,
+          "floor": 23,
+          "dong": "105동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-02-27",
+          "amount": 100000,
+          "floor": 36,
+          "dong": "106동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-02-24",
+          "amount": 103000,
+          "floor": 13,
+          "dong": "107동",
+          "area": 59.8515,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-02-09",
+          "amount": 103000,
+          "floor": 18,
+          "dong": "",
+          "area": 59.8515,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-02-07",
+          "amount": 103000,
+          "floor": 26,
+          "dong": "107동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-01-25",
+          "amount": 96000,
+          "floor": 19,
+          "dong": "105동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-01-17",
+          "amount": 94950,
+          "floor": 8,
+          "dong": "105동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-01-10",
+          "amount": 96000,
+          "floor": 15,
+          "dong": "105동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-01-10",
+          "amount": 95000,
+          "floor": 13,
+          "dong": "105동",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        },
+        {
+          "date": "2026-01-06",
+          "amount": 99900,
+          "floor": 22,
+          "dong": "107동",
+          "area": 59.8515,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "더비치푸르지오써밋"
+        }
+      ],
+      "cancelled_transactions": [],
+      "price_gap": 48500,
+      "base_price_ratio": 185.84,
+      "base_vs_target_ratio": 53.81,
+      "drawdown_from_peak": -2.33
+    },
+    {
+      "label": "드파인광안",
+      "code": "26500",
+      "size": 59,
+      "kind": "일반매매",
+      "status": "단지명 매칭 없음 또는 거래 없음",
+      "count_12m": 0,
+      "count_30d": 0,
+      "count_90d": 0,
+      "median_30d": null,
+      "median_90d": null,
+      "peak_12m": null,
+      "latest_trade": null,
+      "high_floor_count": 0,
+      "high_floor_median_90d": null,
+      "monthly": {},
+      "cancelled_count": 0,
+      "transactions": [],
+      "cancelled_transactions": [],
+      "price_gap": null,
+      "base_price_ratio": null,
+      "base_vs_target_ratio": null,
+      "drawdown_from_peak": null
+    },
+    {
+      "label": "쌍용예가디오션",
+      "code": "26500",
+      "size": 59,
+      "kind": "일반매매",
+      "status": "거래 확인",
+      "count_12m": 1,
+      "count_30d": 0,
+      "count_90d": 0,
+      "median_30d": null,
+      "median_90d": null,
+      "peak_12m": 89000,
+      "latest_trade": {
+        "date": "2026-02-15",
+        "amount": 89000,
+        "floor": 19,
+        "dong": "101",
+        "area": 59.991,
+        "cancelled": false,
+        "cancel_date": "",
+        "right_type": "",
+        "apt_name": "쌍용예가디오션"
+      },
+      "high_floor_count": 0,
+      "high_floor_median_90d": null,
+      "monthly": {
+        "2026-02": {
+          "count": 1,
+          "median": 89000
+        }
+      },
+      "cancelled_count": 1,
+      "transactions": [
+        {
+          "date": "2026-02-15",
+          "amount": 89000,
+          "floor": 19,
+          "dong": "101",
+          "area": 59.991,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "쌍용예가디오션"
+        }
+      ],
+      "cancelled_transactions": [
+        {
+          "date": "2026-02-15",
+          "amount": 89000,
+          "floor": 19,
+          "dong": "",
+          "area": 59.991,
+          "cancelled": true,
+          "cancel_date": "26.05.12",
+          "right_type": "",
+          "apt_name": "쌍용예가디오션"
+        }
+      ],
+      "price_gap": null,
+      "base_price_ratio": null,
+      "base_vs_target_ratio": null,
+      "drawdown_from_peak": null
+    },
+    {
+      "label": "대연SK뷰힐스",
+      "code": "26290",
+      "size": 59,
+      "kind": "일반매매",
+      "status": "거래 확인",
+      "count_12m": 16,
+      "count_30d": 1,
+      "count_90d": 3,
+      "median_30d": 73500,
+      "median_90d": 71000,
+      "peak_12m": 77000,
+      "latest_trade": {
+        "date": "2026-11-25",
+        "amount": 73500,
+        "floor": 9,
+        "dong": "",
+        "area": 59.9975,
+        "cancelled": false,
+        "cancel_date": "",
+        "right_type": "",
+        "apt_name": "대연SKVIEWHills"
+      },
+      "high_floor_count": 4,
+      "high_floor_median_90d": null,
+      "monthly": {
+        "2026-01": {
+          "count": 2,
+          "median": 69750.0
+        },
+        "2026-02": {
+          "count": 1,
+          "median": 71000
+        },
+        "2026-04": {
+          "count": 2,
+          "median": 73900.0
+        },
+        "2026-05": {
+          "count": 2,
+          "median": 75000.0
+        },
+        "2026-06": {
+          "count": 4,
+          "median": 73750.0
+        },
+        "2026-07": {
+          "count": 1,
+          "median": 71500
+        },
+        "2026-08": {
+          "count": 1,
+          "median": 74000
+        },
+        "2026-09": {
+          "count": 2,
+          "median": 70000.0
+        },
+        "2026-11": {
+          "count": 1,
+          "median": 73500
+        }
+      },
+      "cancelled_count": 0,
+      "transactions": [
+        {
+          "date": "2026-11-25",
+          "amount": 73500,
+          "floor": 9,
+          "dong": "",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-09-06",
+          "amount": 69000,
+          "floor": 13,
+          "dong": "103동",
+          "area": 59.9787,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-09-04",
+          "amount": 71000,
+          "floor": 13,
+          "dong": "102동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-08-22",
+          "amount": 74000,
+          "floor": 11,
+          "dong": "103동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-07-09",
+          "amount": 71500,
+          "floor": 6,
+          "dong": "103동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-06-30",
+          "amount": 72500,
+          "floor": 12,
+          "dong": "103동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-06-20",
+          "amount": 77000,
+          "floor": 25,
+          "dong": "102동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-06-20",
+          "amount": 75000,
+          "floor": 22,
+          "dong": "103동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-06-03",
+          "amount": 71000,
+          "floor": 6,
+          "dong": "102동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-05-21",
+          "amount": 76000,
+          "floor": 21,
+          "dong": "102동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-05-13",
+          "amount": 74000,
+          "floor": 19,
+          "dong": "102동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-04-18",
+          "amount": 74000,
+          "floor": 12,
+          "dong": "102동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-04-04",
+          "amount": 73800,
+          "floor": 19,
+          "dong": "102동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-02-04",
+          "amount": 71000,
+          "floor": 5,
+          "dong": "103동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-01-27",
+          "amount": 67500,
+          "floor": 3,
+          "dong": "102동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        },
+        {
+          "date": "2026-01-11",
+          "amount": 72000,
+          "floor": 23,
+          "dong": "103동",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연SKVIEWHills"
+        }
+      ],
+      "cancelled_transactions": [],
+      "price_gap": 14500,
+      "base_price_ratio": 125.66,
+      "base_vs_target_ratio": 79.58,
+      "drawdown_from_peak": -7.79
+    },
+    {
+      "label": "대연혁신도시",
+      "code": "26290",
+      "size": 59,
+      "kind": "일반매매",
+      "status": "거래 확인",
+      "count_12m": 5,
+      "count_30d": 0,
+      "count_90d": 1,
+      "median_30d": null,
+      "median_90d": 82000,
+      "peak_12m": 82000,
+      "latest_trade": {
+        "date": "2026-10-12",
+        "amount": 82000,
+        "floor": 30,
+        "dong": "",
+        "area": 59.99,
+        "cancelled": false,
+        "cancel_date": "",
+        "right_type": "",
+        "apt_name": "대연힐스테이트푸르지오"
+      },
+      "high_floor_count": 3,
+      "high_floor_median_90d": 82000,
+      "monthly": {
+        "2026-01": {
+          "count": 2,
+          "median": 78000.0
+        },
+        "2026-03": {
+          "count": 1,
+          "median": 77900
+        },
+        "2026-04": {
+          "count": 1,
+          "median": 79000
+        },
+        "2026-10": {
+          "count": 1,
+          "median": 82000
+        }
+      },
+      "cancelled_count": 1,
+      "transactions": [
+        {
+          "date": "2026-10-12",
+          "amount": 82000,
+          "floor": 30,
+          "dong": "",
+          "area": 59.99,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연힐스테이트푸르지오"
+        },
+        {
+          "date": "2026-04-04",
+          "amount": 79000,
+          "floor": 29,
+          "dong": "112",
+          "area": 59.99,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연힐스테이트푸르지오"
+        },
+        {
+          "date": "2026-03-02",
+          "amount": 77900,
+          "floor": 11,
+          "dong": "110",
+          "area": 59.99,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연힐스테이트푸르지오"
+        },
+        {
+          "date": "2026-01-21",
+          "amount": 78000,
+          "floor": 7,
+          "dong": "112",
+          "area": 59.99,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연힐스테이트푸르지오"
+        },
+        {
+          "date": "2026-01-05",
+          "amount": 78000,
+          "floor": 24,
+          "dong": "110",
+          "area": 59.99,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "대연힐스테이트푸르지오"
+        }
+      ],
+      "cancelled_transactions": [
+        {
+          "date": "2026-01-21",
+          "amount": 78000,
+          "floor": 7,
+          "dong": "",
+          "area": 59.99,
+          "cancelled": true,
+          "cancel_date": "26.04.29",
+          "right_type": "",
+          "apt_name": "대연힐스테이트푸르지오"
+        }
+      ],
+      "price_gap": 25500,
+      "base_price_ratio": 145.13,
+      "base_vs_target_ratio": 68.9,
+      "drawdown_from_peak": 0.0
+    },
+    {
+      "label": "동래래미안아이파크",
+      "code": "26260",
+      "size": 59,
+      "kind": "일반매매",
+      "status": "거래 확인",
+      "count_12m": 60,
+      "count_30d": 3,
+      "count_90d": 12,
+      "median_30d": 79000,
+      "median_90d": 79450.0,
+      "peak_12m": 83000,
+      "latest_trade": {
+        "date": "2026-11-07",
+        "amount": 79000,
+        "floor": 28,
+        "dong": "",
+        "area": 59.9865,
+        "cancelled": false,
+        "cancel_date": "",
+        "right_type": "",
+        "apt_name": "동래래미안아이파크"
+      },
+      "high_floor_count": 17,
+      "high_floor_median_90d": 79000.0,
+      "monthly": {
+        "2026-01": {
+          "count": 14,
+          "median": 79000.0
+        },
+        "2026-02": {
+          "count": 5,
+          "median": 79900
+        },
+        "2026-03": {
+          "count": 10,
+          "median": 77750.0
+        },
+        "2026-04": {
+          "count": 7,
+          "median": 77600
+        },
+        "2026-05": {
+          "count": 2,
+          "median": 77450.0
+        },
+        "2026-06": {
+          "count": 5,
+          "median": 79500
+        },
+        "2026-07": {
+          "count": 4,
+          "median": 74950.0
+        },
+        "2026-08": {
+          "count": 1,
+          "median": 80000
+        },
+        "2026-09": {
+          "count": 3,
+          "median": 79500
+        },
+        "2026-10": {
+          "count": 5,
+          "median": 80500
+        },
+        "2026-11": {
+          "count": 4,
+          "median": 79200.0
+        }
+      },
+      "cancelled_count": 6,
+      "transactions": [
+        {
+          "date": "2026-11-07",
+          "amount": 79000,
+          "floor": 28,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-11-07",
+          "amount": 76500,
+          "floor": 5,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-11-06",
+          "amount": 79400,
+          "floor": 24,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-11-01",
+          "amount": 80000,
+          "floor": 16,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-10-14",
+          "amount": 83000,
+          "floor": 16,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-10-13",
+          "amount": 80500,
+          "floor": 12,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-10-09",
+          "amount": 81700,
+          "floor": 14,
+          "dong": "",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-10-03",
+          "amount": 79000,
+          "floor": 32,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-10-01",
+          "amount": 72000,
+          "floor": 19,
+          "dong": "102",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-09-28",
+          "amount": 79500,
+          "floor": 12,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-09-21",
+          "amount": 73800,
+          "floor": 21,
+          "dong": "",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-09-07",
+          "amount": 81000,
+          "floor": 12,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-08-16",
+          "amount": 80000,
+          "floor": 15,
+          "dong": "207",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-07-26",
+          "amount": 77500,
+          "floor": 5,
+          "dong": "201",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-07-24",
+          "amount": 79500,
+          "floor": 13,
+          "dong": "304",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-07-18",
+          "amount": 67900,
+          "floor": 1,
+          "dong": "102",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-07-14",
+          "amount": 72400,
+          "floor": 21,
+          "dong": "103",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-06-30",
+          "amount": 69800,
+          "floor": 2,
+          "dong": "103",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-06-28",
+          "amount": 79500,
+          "floor": 9,
+          "dong": "201",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-06-23",
+          "amount": 81000,
+          "floor": 7,
+          "dong": "304",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-06-19",
+          "amount": 81000,
+          "floor": 7,
+          "dong": "303",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-06-13",
+          "amount": 71000,
+          "floor": 12,
+          "dong": "102",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-05-16",
+          "amount": 82900,
+          "floor": 31,
+          "dong": "201",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-05-01",
+          "amount": 72000,
+          "floor": 20,
+          "dong": "103",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-04-27",
+          "amount": 80000,
+          "floor": 19,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-04-25",
+          "amount": 80900,
+          "floor": 8,
+          "dong": "303",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-04-25",
+          "amount": 70400,
+          "floor": 14,
+          "dong": "102",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-04-25",
+          "amount": 68000,
+          "floor": 10,
+          "dong": "103",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-04-21",
+          "amount": 77600,
+          "floor": 2,
+          "dong": "304",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-04-16",
+          "amount": 80500,
+          "floor": 9,
+          "dong": "304",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-04-02",
+          "amount": 71100,
+          "floor": 14,
+          "dong": "103",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-03-28",
+          "amount": 78000,
+          "floor": 4,
+          "dong": "304",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-03-25",
+          "amount": 81000,
+          "floor": 21,
+          "dong": "207",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-03-23",
+          "amount": 71500,
+          "floor": 21,
+          "dong": "102",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-03-22",
+          "amount": 83000,
+          "floor": 27,
+          "dong": "303",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-03-19",
+          "amount": 81500,
+          "floor": 27,
+          "dong": "303",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-03-18",
+          "amount": 77500,
+          "floor": 5,
+          "dong": "207",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-03-14",
+          "amount": 70000,
+          "floor": 10,
+          "dong": "103",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-03-14",
+          "amount": 69200,
+          "floor": 7,
+          "dong": "102",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-03-09",
+          "amount": 80000,
+          "floor": 30,
+          "dong": "201",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-03-01",
+          "amount": 68350,
+          "floor": 10,
+          "dong": "103",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-02-24",
+          "amount": 77800,
+          "floor": 10,
+          "dong": "304",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-02-23",
+          "amount": 80000,
+          "floor": 18,
+          "dong": "303",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-02-13",
+          "amount": 79900,
+          "floor": 19,
+          "dong": "303",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-02-10",
+          "amount": 70500,
+          "floor": 10,
+          "dong": "103",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-02-07",
+          "amount": 80500,
+          "floor": 28,
+          "dong": "304",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-31",
+          "amount": 79700,
+          "floor": 28,
+          "dong": "201",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-30",
+          "amount": 80000,
+          "floor": 18,
+          "dong": "207",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-24",
+          "amount": 62500,
+          "floor": 3,
+          "dong": "102",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-23",
+          "amount": 78500,
+          "floor": 24,
+          "dong": "207",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-23",
+          "amount": 50000,
+          "floor": 25,
+          "dong": "304",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-20",
+          "amount": 76000,
+          "floor": 6,
+          "dong": "204",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-19",
+          "amount": 80000,
+          "floor": 11,
+          "dong": "207",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-17",
+          "amount": 80000,
+          "floor": 29,
+          "dong": "207",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-17",
+          "amount": 79850,
+          "floor": 17,
+          "dong": "303",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-17",
+          "amount": 79500,
+          "floor": 18,
+          "dong": "304",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-14",
+          "amount": 79900,
+          "floor": 17,
+          "dong": "304",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-10",
+          "amount": 75000,
+          "floor": 8,
+          "dong": "204",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-07",
+          "amount": 71700,
+          "floor": 7,
+          "dong": "201",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-06",
+          "amount": 67000,
+          "floor": 1,
+          "dong": "204",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        }
+      ],
+      "cancelled_transactions": [
+        {
+          "date": "2026-07-14",
+          "amount": 72400,
+          "floor": 21,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": true,
+          "cancel_date": "26.08.12",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-07-10",
+          "amount": 72000,
+          "floor": 19,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": true,
+          "cancel_date": "26.10.01",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-03-23",
+          "amount": 71500,
+          "floor": 21,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": true,
+          "cancel_date": "26.06.30",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-03-09",
+          "amount": 80000,
+          "floor": 30,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": true,
+          "cancel_date": "26.07.24",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-19",
+          "amount": 80000,
+          "floor": 11,
+          "dong": "",
+          "area": 59.9069,
+          "cancelled": true,
+          "cancel_date": "26.06.04",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-01-14",
+          "amount": 79900,
+          "floor": 17,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": true,
+          "cancel_date": "26.03.30",
+          "right_type": "",
+          "apt_name": "동래래미안아이파크"
+        }
+      ],
+      "price_gap": 22950.0,
+      "base_price_ratio": 140.62,
+      "base_vs_target_ratio": 71.11,
+      "drawdown_from_peak": -4.28
+    },
+    {
+      "label": "사직롯데캐슬더클래식",
+      "code": "26260",
+      "size": 59,
+      "kind": "일반매매",
+      "status": "거래 확인",
+      "count_12m": 7,
+      "count_30d": 0,
+      "count_90d": 1,
+      "median_30d": null,
+      "median_90d": 90500,
+      "peak_12m": 90500,
+      "latest_trade": {
+        "date": "2026-10-12",
+        "amount": 90500,
+        "floor": 29,
+        "dong": "",
+        "area": 59.9024,
+        "cancelled": false,
+        "cancel_date": "",
+        "right_type": "",
+        "apt_name": "사직롯데캐슬더클래식"
+      },
+      "high_floor_count": 5,
+      "high_floor_median_90d": 90500,
+      "monthly": {
+        "2026-03": {
+          "count": 2,
+          "median": 88450.0
+        },
+        "2026-04": {
+          "count": 1,
+          "median": 87900
+        },
+        "2026-06": {
+          "count": 1,
+          "median": 88800
+        },
+        "2026-07": {
+          "count": 1,
+          "median": 88700
+        },
+        "2026-08": {
+          "count": 1,
+          "median": 88000
+        },
+        "2026-10": {
+          "count": 1,
+          "median": 90500
+        }
+      },
+      "cancelled_count": 0,
+      "transactions": [
+        {
+          "date": "2026-10-12",
+          "amount": 90500,
+          "floor": 29,
+          "dong": "",
+          "area": 59.9024,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "사직롯데캐슬더클래식"
+        },
+        {
+          "date": "2026-08-17",
+          "amount": 88000,
+          "floor": 15,
+          "dong": "107",
+          "area": 59.9024,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "사직롯데캐슬더클래식"
+        },
+        {
+          "date": "2026-07-23",
+          "amount": 88700,
+          "floor": 17,
+          "dong": "107",
+          "area": 59.9024,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "사직롯데캐슬더클래식"
+        },
+        {
+          "date": "2026-06-06",
+          "amount": 88800,
+          "floor": 23,
+          "dong": "102",
+          "area": 59.9024,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "사직롯데캐슬더클래식"
+        },
+        {
+          "date": "2026-04-16",
+          "amount": 87900,
+          "floor": 21,
+          "dong": "107",
+          "area": 59.9024,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "사직롯데캐슬더클래식"
+        },
+        {
+          "date": "2026-03-25",
+          "amount": 88900,
+          "floor": 28,
+          "dong": "102",
+          "area": 59.9024,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "사직롯데캐슬더클래식"
+        },
+        {
+          "date": "2026-03-04",
+          "amount": 88000,
+          "floor": 32,
+          "dong": "107",
+          "area": 59.9024,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "사직롯데캐슬더클래식"
+        }
+      ],
+      "cancelled_transactions": [],
+      "price_gap": 34000,
+      "base_price_ratio": 160.18,
+      "base_vs_target_ratio": 62.43,
+      "drawdown_from_peak": 0.0
+    },
+    {
+      "label": "광안자이",
+      "code": "26500",
+      "size": 59,
+      "kind": "일반매매",
+      "status": "거래 확인",
+      "count_12m": 4,
+      "count_30d": 0,
+      "count_90d": 2,
+      "median_30d": null,
+      "median_90d": 79000.0,
+      "peak_12m": 85000,
+      "latest_trade": {
+        "date": "2026-11-02",
+        "amount": 73000,
+        "floor": 2,
+        "dong": "",
+        "area": 59.85,
+        "cancelled": false,
+        "cancel_date": "",
+        "right_type": "",
+        "apt_name": "광안자이"
+      },
+      "high_floor_count": 2,
+      "high_floor_median_90d": 85000,
+      "monthly": {
+        "2026-05": {
+          "count": 1,
+          "median": 63000
+        },
+        "2026-07": {
+          "count": 1,
+          "median": 83000
+        },
+        "2026-10": {
+          "count": 1,
+          "median": 85000
+        },
+        "2026-11": {
+          "count": 1,
+          "median": 73000
+        }
+      },
+      "cancelled_count": 0,
+      "transactions": [
+        {
+          "date": "2026-11-02",
+          "amount": 73000,
+          "floor": 2,
+          "dong": "",
+          "area": 59.85,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "광안자이"
+        },
+        {
+          "date": "2026-10-24",
+          "amount": 85000,
+          "floor": 32,
+          "dong": "",
+          "area": 59.85,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "광안자이"
+        },
+        {
+          "date": "2026-07-19",
+          "amount": 83000,
+          "floor": 29,
+          "dong": "107",
+          "area": 59.85,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "광안자이"
+        },
+        {
+          "date": "2026-05-07",
+          "amount": 63000,
+          "floor": 1,
+          "dong": "107",
+          "area": 59.85,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "광안자이"
+        }
+      ],
+      "cancelled_transactions": [],
+      "price_gap": 22500.0,
+      "base_price_ratio": 139.82,
+      "base_vs_target_ratio": 71.52,
+      "drawdown_from_peak": -7.06
+    }
+  ],
+  "presales": [
+    {
+      "label": "드파인광안",
+      "code": "26500",
+      "size": 59,
+      "kind": "분양권",
+      "status": "거래 확인",
+      "count_12m": 31,
+      "count_30d": 0,
+      "count_90d": 1,
+      "median_30d": null,
+      "median_90d": 91800,
+      "peak_12m": 91800,
+      "latest_trade": {
+        "date": "2026-10-14",
+        "amount": 91800,
+        "floor": 20,
+        "dong": "",
+        "area": 59.8951,
+        "cancelled": false,
+        "cancel_date": "",
+        "right_type": "",
+        "apt_name": "드파인 광안"
+      },
+      "high_floor_count": 1,
+      "high_floor_median_90d": 91800,
+      "monthly": {
+        "2026-01": {
+          "count": 7,
+          "median": 85302
+        },
+        "2026-02": {
+          "count": 6,
+          "median": 84771.0
+        },
+        "2026-03": {
+          "count": 5,
+          "median": 84072
+        },
+        "2026-04": {
+          "count": 2,
+          "median": 82443.5
+        },
+        "2026-05": {
+          "count": 3,
+          "median": 81900
+        },
+        "2026-06": {
+          "count": 1,
+          "median": 85618
+        },
+        "2026-07": {
+          "count": 2,
+          "median": 86376.0
+        },
+        "2026-08": {
+          "count": 4,
+          "median": 83376.0
+        },
+        "2026-10": {
+          "count": 1,
+          "median": 91800
+        }
+      },
+      "cancelled_count": 3,
+      "transactions": [
+        {
+          "date": "2026-10-14",
+          "amount": 91800,
+          "floor": 20,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-08-15",
+          "amount": 85882,
+          "floor": 6,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-08-12",
+          "amount": 74350,
+          "floor": 1,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-08-06",
+          "amount": 85482,
+          "floor": 5,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-08-04",
+          "amount": 81270,
+          "floor": 13,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-07-30",
+          "amount": 87482,
+          "floor": 7,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-07-14",
+          "amount": 85270,
+          "floor": 11,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-06-11",
+          "amount": 85618,
+          "floor": 5,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-05-16",
+          "amount": 87319,
+          "floor": 17,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-05-14",
+          "amount": 81900,
+          "floor": 5,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-05-09",
+          "amount": 75000,
+          "floor": 1,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-04-25",
+          "amount": 79405,
+          "floor": 3,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-04-18",
+          "amount": 85482,
+          "floor": 6,
+          "dong": "",
+          "area": 59.89,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-03-20",
+          "amount": 87392,
+          "floor": 15,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-03-20",
+          "amount": 83301,
+          "floor": 10,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-03-14",
+          "amount": 85783,
+          "floor": 5,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-03-08",
+          "amount": 84072,
+          "floor": 10,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-03-07",
+          "amount": 70362,
+          "floor": 1,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-02-20",
+          "amount": 85483,
+          "floor": 7,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-02-14",
+          "amount": 85218,
+          "floor": 5,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-02-12",
+          "amount": 82050,
+          "floor": 6,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-02-10",
+          "amount": 84920,
+          "floor": 11,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-02-02",
+          "amount": 84622,
+          "floor": 9,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-02-01",
+          "amount": 79542,
+          "floor": 4,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-01-26",
+          "amount": 86619,
+          "floor": 17,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-01-22",
+          "amount": 85302,
+          "floor": 14,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-01-19",
+          "amount": 83332,
+          "floor": 4,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-01-17",
+          "amount": 84670,
+          "floor": 12,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-01-11",
+          "amount": 85802,
+          "floor": 10,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-01-02",
+          "amount": 85942,
+          "floor": 13,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-01-01",
+          "amount": 84262,
+          "floor": 4,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        }
+      ],
+      "cancelled_transactions": [
+        {
+          "date": "2026-06-06",
+          "amount": 85270,
+          "floor": 11,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": true,
+          "cancel_date": "26.06.26",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-05-16",
+          "amount": 87319,
+          "floor": 17,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": true,
+          "cancel_date": "26.05.22",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        },
+        {
+          "date": "2026-03-20",
+          "amount": 83301,
+          "floor": 10,
+          "dong": "",
+          "area": 59.8951,
+          "cancelled": true,
+          "cancel_date": "26.04.08",
+          "right_type": "",
+          "apt_name": "드파인 광안"
+        }
+      ]
+    }
+  ]
+}
