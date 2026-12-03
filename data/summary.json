@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -517,9 +517,9 @@
       "status": "거래 확인",
       "count_12m": 18,
       "count_30d": 2,
-      "count_90d": 7,
+      "count_90d": 6,
       "median_30d": 94700.0,
-      "median_90d": 97000,
+      "median_90d": 95650.0,
       "peak_12m": 100000,
       "latest_trade": {
         "date": "2026-11-14",
@@ -819,10 +819,10 @@
           "apt_name": "더샵남천프레스티지"
         }
       ],
-      "price_gap": 40500,
-      "base_price_ratio": 171.68,
-      "base_vs_target_ratio": 58.25,
-      "drawdown_from_peak": -3.0
+      "price_gap": 39150.0,
+      "base_price_ratio": 169.29,
+      "base_vs_target_ratio": 59.07,
+      "drawdown_from_peak": -4.35
     },
     {
       "label": "대연푸르지오써밋",
@@ -1426,9 +1426,9 @@
       "status": "거래 확인",
       "count_12m": 16,
       "count_30d": 1,
-      "count_90d": 3,
+      "count_90d": 2,
       "median_30d": 73500,
-      "median_90d": 71000,
+      "median_90d": 71250.0,
       "peak_12m": 77000,
       "latest_trade": {
         "date": "2026-11-25",
@@ -1679,10 +1679,10 @@
         }
       ],
       "cancelled_transactions": [],
-      "price_gap": 14500,
-      "base_price_ratio": 125.66,
-      "base_vs_target_ratio": 79.58,
-      "drawdown_from_peak": -7.79
+      "price_gap": 14750.0,
+      "base_price_ratio": 126.11,
+      "base_vs_target_ratio": 79.3,
+      "drawdown_from_peak": -7.47
     },
     {
       "label": "대연혁신도시",
