@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -1426,9 +1426,9 @@
       "status": "거래 확인",
       "count_12m": 16,
       "count_30d": 1,
-      "count_90d": 2,
+      "count_90d": 1,
       "median_30d": 73500,
-      "median_90d": 71250.0,
+      "median_90d": 73500,
       "peak_12m": 77000,
       "latest_trade": {
         "date": "2026-11-25",
@@ -1679,10 +1679,10 @@
         }
       ],
       "cancelled_transactions": [],
-      "price_gap": 14750.0,
-      "base_price_ratio": 126.11,
-      "base_vs_target_ratio": 79.3,
-      "drawdown_from_peak": -7.47
+      "price_gap": 17000,
+      "base_price_ratio": 130.09,
+      "base_vs_target_ratio": 76.87,
+      "drawdown_from_peak": -4.55
     },
     {
       "label": "대연혁신도시",
@@ -1817,11 +1817,11 @@
       "size": 59,
       "kind": "일반매매",
       "status": "거래 확인",
-      "count_12m": 60,
-      "count_30d": 3,
-      "count_90d": 12,
-      "median_30d": 79000,
-      "median_90d": 79450.0,
+      "count_12m": 61,
+      "count_30d": 4,
+      "count_90d": 13,
+      "median_30d": 79200.0,
+      "median_90d": 79500,
       "peak_12m": 83000,
       "latest_trade": {
         "date": "2026-11-07",
@@ -1879,8 +1879,8 @@
           "median": 80500
         },
         "2026-11": {
-          "count": 4,
-          "median": 79200.0
+          "count": 5,
+          "median": 79400
         }
       },
       "cancelled_count": 6,
@@ -1908,6 +1908,18 @@
           "cancel_date": "",
           "right_type": "",
           "first_seen": "2026-12-02",
+          "apt_name": "동래래미안아이파크"
+        },
+        {
+          "date": "2026-11-06",
+          "amount": 79500,
+          "floor": 10,
+          "dong": "",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "first_seen": "2026-12-05",
           "apt_name": "동래래미안아이파크"
         },
         {
@@ -2681,10 +2693,10 @@
           "apt_name": "동래래미안아이파크"
         }
       ],
-      "price_gap": 22950.0,
-      "base_price_ratio": 140.62,
-      "base_vs_target_ratio": 71.11,
-      "drawdown_from_peak": -4.28
+      "price_gap": 23000,
+      "base_price_ratio": 140.71,
+      "base_vs_target_ratio": 71.07,
+      "drawdown_from_peak": -4.22
     },
     {
       "label": "사직롯데캐슬더클래식",
