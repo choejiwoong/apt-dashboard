@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -517,9 +517,9 @@
       "status": "거래 확인",
       "count_12m": 18,
       "count_30d": 2,
-      "count_90d": 6,
+      "count_90d": 5,
       "median_30d": 94700.0,
-      "median_90d": 95650.0,
+      "median_90d": 97000,
       "peak_12m": 100000,
       "latest_trade": {
         "date": "2026-11-14",
@@ -819,10 +819,10 @@
           "apt_name": "더샵남천프레스티지"
         }
       ],
-      "price_gap": 39150.0,
-      "base_price_ratio": 169.29,
-      "base_vs_target_ratio": 59.07,
-      "drawdown_from_peak": -4.35
+      "price_gap": 40500,
+      "base_price_ratio": 171.68,
+      "base_vs_target_ratio": 58.25,
+      "drawdown_from_peak": -3.0
     },
     {
       "label": "대연푸르지오써밋",
@@ -831,9 +831,9 @@
       "kind": "일반매매",
       "status": "거래 확인",
       "count_12m": 35,
-      "count_30d": 2,
+      "count_30d": 1,
       "count_90d": 7,
-      "median_30d": 103500.0,
+      "median_30d": 105000,
       "median_90d": 105000,
       "peak_12m": 107500,
       "latest_trade": {
@@ -1818,10 +1818,10 @@
       "kind": "일반매매",
       "status": "거래 확인",
       "count_12m": 61,
-      "count_30d": 4,
-      "count_90d": 13,
-      "median_30d": 79200.0,
-      "median_90d": 79500,
+      "count_30d": 2,
+      "count_90d": 12,
+      "median_30d": 77750.0,
+      "median_90d": 79450.0,
       "peak_12m": 83000,
       "latest_trade": {
         "date": "2026-11-07",
@@ -2693,10 +2693,10 @@
           "apt_name": "동래래미안아이파크"
         }
       ],
-      "price_gap": 23000,
-      "base_price_ratio": 140.71,
-      "base_vs_target_ratio": 71.07,
-      "drawdown_from_peak": -4.22
+      "price_gap": 22950.0,
+      "base_price_ratio": 140.62,
+      "base_vs_target_ratio": 71.11,
+      "drawdown_from_peak": -4.28
     },
     {
       "label": "사직롯데캐슬더클래식",
