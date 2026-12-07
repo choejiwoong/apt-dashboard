@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -1818,9 +1818,9 @@
       "kind": "일반매매",
       "status": "거래 확인",
       "count_12m": 61,
-      "count_30d": 2,
+      "count_30d": 0,
       "count_90d": 12,
-      "median_30d": 77750.0,
+      "median_30d": null,
       "median_90d": 79450.0,
       "peak_12m": 83000,
       "latest_trade": {
@@ -1986,12 +1986,12 @@
           "date": "2026-10-03",
           "amount": 79000,
           "floor": 32,
-          "dong": "",
+          "dong": "201",
           "area": 59.9865,
           "cancelled": false,
           "cancel_date": "",
           "right_type": "",
-          "first_seen": "2026-12-02",
+          "first_seen": "2026-12-07",
           "apt_name": "동래래미안아이파크"
         },
         {
