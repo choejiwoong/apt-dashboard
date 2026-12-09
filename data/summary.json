@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -1690,22 +1690,22 @@
       "size": 59,
       "kind": "일반매매",
       "status": "거래 확인",
-      "count_12m": 5,
-      "count_30d": 0,
-      "count_90d": 1,
-      "median_30d": null,
-      "median_90d": 82000,
+      "count_12m": 6,
+      "count_30d": 1,
+      "count_90d": 2,
+      "median_30d": 73000,
+      "median_90d": 77500.0,
       "peak_12m": 82000,
       "latest_trade": {
-        "date": "2026-10-12",
-        "amount": 82000,
-        "floor": 30,
+        "date": "2026-12-04",
+        "amount": 73000,
+        "floor": 2,
         "dong": "",
         "area": 59.99,
         "cancelled": false,
         "cancel_date": "",
         "right_type": "",
-        "first_seen": "2026-12-02",
+        "first_seen": "2026-12-09",
         "apt_name": "대연힐스테이트푸르지오"
       },
       "high_floor_count": 3,
@@ -1726,11 +1726,27 @@
         "2026-10": {
           "count": 1,
           "median": 82000
+        },
+        "2026-12": {
+          "count": 1,
+          "median": 73000
         }
       },
       "cancelled_count": 1,
       "overlap_suspected_count": 1,
       "transactions": [
+        {
+          "date": "2026-12-04",
+          "amount": 73000,
+          "floor": 2,
+          "dong": "",
+          "area": 59.99,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "first_seen": "2026-12-09",
+          "apt_name": "대연힐스테이트푸르지오"
+        },
         {
           "date": "2026-10-12",
           "amount": 82000,
@@ -1806,10 +1822,10 @@
           "apt_name": "대연힐스테이트푸르지오"
         }
       ],
-      "price_gap": 25500,
-      "base_price_ratio": 145.13,
-      "base_vs_target_ratio": 68.9,
-      "drawdown_from_peak": 0.0
+      "price_gap": 21000.0,
+      "base_price_ratio": 137.17,
+      "base_vs_target_ratio": 72.9,
+      "drawdown_from_peak": -5.49
     },
     {
       "label": "동래래미안아이파크",
