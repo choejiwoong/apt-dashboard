@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -16,25 +16,25 @@
       "size": 59,
       "kind": "일반매매",
       "status": "거래 확인",
-      "count_12m": 33,
-      "count_30d": 0,
+      "count_12m": 34,
+      "count_30d": 1,
       "count_90d": 5,
-      "median_30d": null,
+      "median_30d": 55250,
       "median_90d": 56500,
       "peak_12m": 58500,
       "latest_trade": {
-        "date": "2026-10-22",
-        "amount": 57000,
-        "floor": 21,
+        "date": "2026-12-07",
+        "amount": 55250,
+        "floor": 26,
         "dong": "",
-        "area": 59.9694,
+        "area": 59.9642,
         "cancelled": false,
         "cancel_date": "",
         "right_type": "",
-        "first_seen": "2026-12-02",
+        "first_seen": "2026-12-10",
         "apt_name": "수영SKVIEW1단지"
       },
-      "high_floor_count": 10,
+      "high_floor_count": 11,
       "high_floor_median_90d": 57000,
       "monthly": {
         "2026-01": {
@@ -76,11 +76,27 @@
         "2026-10": {
           "count": 4,
           "median": 56750.0
+        },
+        "2026-12": {
+          "count": 1,
+          "median": 55250
         }
       },
       "cancelled_count": 2,
       "overlap_suspected_count": 2,
       "transactions": [
+        {
+          "date": "2026-12-07",
+          "amount": 55250,
+          "floor": 26,
+          "dong": "",
+          "area": 59.9642,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "first_seen": "2026-12-10",
+          "apt_name": "수영SKVIEW1단지"
+        },
         {
           "date": "2026-10-22",
           "amount": 57000,
@@ -1833,26 +1849,26 @@
       "size": 59,
       "kind": "일반매매",
       "status": "거래 확인",
-      "count_12m": 61,
-      "count_30d": 0,
-      "count_90d": 12,
-      "median_30d": null,
-      "median_90d": 79450.0,
+      "count_12m": 62,
+      "count_30d": 1,
+      "count_90d": 13,
+      "median_30d": 70000,
+      "median_90d": 79400,
       "peak_12m": 83000,
       "latest_trade": {
-        "date": "2026-11-07",
-        "amount": 79000,
-        "floor": 28,
+        "date": "2026-12-06",
+        "amount": 70000,
+        "floor": 22,
         "dong": "",
         "area": 59.9865,
         "cancelled": false,
         "cancel_date": "",
         "right_type": "",
-        "first_seen": "2026-12-02",
+        "first_seen": "2026-12-10",
         "apt_name": "동래래미안아이파크"
       },
-      "high_floor_count": 17,
-      "high_floor_median_90d": 79000.0,
+      "high_floor_count": 18,
+      "high_floor_median_90d": 79000,
       "monthly": {
         "2026-01": {
           "count": 14,
@@ -1897,11 +1913,27 @@
         "2026-11": {
           "count": 5,
           "median": 79400
+        },
+        "2026-12": {
+          "count": 1,
+          "median": 70000
         }
       },
       "cancelled_count": 6,
       "overlap_suspected_count": 5,
       "transactions": [
+        {
+          "date": "2026-12-06",
+          "amount": 70000,
+          "floor": 22,
+          "dong": "",
+          "area": 59.9865,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "first_seen": "2026-12-10",
+          "apt_name": "동래래미안아이파크"
+        },
         {
           "date": "2026-11-07",
           "amount": 79000,
@@ -2709,10 +2741,10 @@
           "apt_name": "동래래미안아이파크"
         }
       ],
-      "price_gap": 22950.0,
-      "base_price_ratio": 140.62,
-      "base_vs_target_ratio": 71.11,
-      "drawdown_from_peak": -4.28
+      "price_gap": 22900,
+      "base_price_ratio": 140.53,
+      "base_vs_target_ratio": 71.16,
+      "drawdown_from_peak": -4.34
     },
     {
       "label": "사직롯데캐슬더클래식",
