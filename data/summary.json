@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -532,9 +532,9 @@
       "kind": "일반매매",
       "status": "거래 확인",
       "count_12m": 18,
-      "count_30d": 2,
+      "count_30d": 1,
       "count_90d": 5,
-      "median_30d": 94700.0,
+      "median_30d": 89400,
       "median_90d": 97000,
       "peak_12m": 100000,
       "latest_trade": {
