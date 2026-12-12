@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -846,26 +846,26 @@
       "size": 59,
       "kind": "일반매매",
       "status": "거래 확인",
-      "count_12m": 35,
-      "count_30d": 1,
-      "count_90d": 7,
-      "median_30d": 105000,
-      "median_90d": 105000,
+      "count_12m": 36,
+      "count_30d": 2,
+      "count_90d": 8,
+      "median_30d": 105250.0,
+      "median_90d": 105000.0,
       "peak_12m": 107500,
       "latest_trade": {
-        "date": "2026-11-17",
-        "amount": 105000,
-        "floor": 7,
+        "date": "2026-12-08",
+        "amount": 105500,
+        "floor": 30,
         "dong": "",
         "area": 59.8917,
         "cancelled": false,
         "cancel_date": "",
         "right_type": "",
-        "first_seen": "2026-12-02",
+        "first_seen": "2026-12-12",
         "apt_name": "더비치푸르지오써밋"
       },
-      "high_floor_count": 17,
-      "high_floor_median_90d": 103750.0,
+      "high_floor_count": 18,
+      "high_floor_median_90d": 105500,
       "monthly": {
         "2026-01": {
           "count": 5,
@@ -910,11 +910,27 @@
         "2026-11": {
           "count": 2,
           "median": 103500.0
+        },
+        "2026-12": {
+          "count": 1,
+          "median": 105500
         }
       },
       "cancelled_count": 0,
       "overlap_suspected_count": 0,
       "transactions": [
+        {
+          "date": "2026-12-08",
+          "amount": 105500,
+          "floor": 30,
+          "dong": "",
+          "area": 59.8917,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "first_seen": "2026-12-12",
+          "apt_name": "더비치푸르지오써밋"
+        },
         {
           "date": "2026-11-17",
           "amount": 105000,
@@ -1337,7 +1353,7 @@
         }
       ],
       "cancelled_transactions": [],
-      "price_gap": 48500,
+      "price_gap": 48500.0,
       "base_price_ratio": 185.84,
       "base_vs_target_ratio": 53.81,
       "drawdown_from_peak": -2.33
@@ -1347,7 +1363,7 @@
       "code": "26500",
       "size": 59,
       "kind": "일반매매",
-      "status": "단지명 매칭 없음 또는 거래 없음",
+      "status": "해당 면적 거래 없음",
       "count_12m": 0,
       "count_30d": 0,
       "count_90d": 0,
