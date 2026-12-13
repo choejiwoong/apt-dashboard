@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -848,9 +848,9 @@
       "status": "거래 확인",
       "count_12m": 36,
       "count_30d": 2,
-      "count_90d": 8,
+      "count_90d": 7,
       "median_30d": 105250.0,
-      "median_90d": 105000.0,
+      "median_90d": 105000,
       "peak_12m": 107500,
       "latest_trade": {
         "date": "2026-12-08",
@@ -865,7 +865,7 @@
         "apt_name": "더비치푸르지오써밋"
       },
       "high_floor_count": 18,
-      "high_floor_median_90d": 105500,
+      "high_floor_median_90d": 106500.0,
       "monthly": {
         "2026-01": {
           "count": 5,
@@ -1353,7 +1353,7 @@
         }
       ],
       "cancelled_transactions": [],
-      "price_gap": 48500.0,
+      "price_gap": 48500,
       "base_price_ratio": 185.84,
       "base_vs_target_ratio": 53.81,
       "drawdown_from_peak": -2.33
