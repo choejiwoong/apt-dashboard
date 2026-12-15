@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -1456,22 +1456,22 @@
       "size": 59,
       "kind": "일반매매",
       "status": "거래 확인",
-      "count_12m": 16,
-      "count_30d": 1,
-      "count_90d": 1,
-      "median_30d": 73500,
-      "median_90d": 73500,
+      "count_12m": 17,
+      "count_30d": 2,
+      "count_90d": 2,
+      "median_30d": 72400.0,
+      "median_90d": 72400.0,
       "peak_12m": 77000,
       "latest_trade": {
-        "date": "2026-11-25",
-        "amount": 73500,
-        "floor": 9,
+        "date": "2026-12-12",
+        "amount": 71300,
+        "floor": 8,
         "dong": "",
         "area": 59.9975,
         "cancelled": false,
         "cancel_date": "",
         "right_type": "",
-        "first_seen": "2026-12-02",
+        "first_seen": "2026-12-16",
         "apt_name": "대연SKVIEWHills"
       },
       "high_floor_count": 4,
@@ -1512,11 +1512,27 @@
         "2026-11": {
           "count": 1,
           "median": 73500
+        },
+        "2026-12": {
+          "count": 1,
+          "median": 71300
         }
       },
       "cancelled_count": 0,
       "overlap_suspected_count": 0,
       "transactions": [
+        {
+          "date": "2026-12-12",
+          "amount": 71300,
+          "floor": 8,
+          "dong": "",
+          "area": 59.9975,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "first_seen": "2026-12-16",
+          "apt_name": "대연SKVIEWHills"
+        },
         {
           "date": "2026-11-25",
           "amount": 73500,
@@ -1711,10 +1727,10 @@
         }
       ],
       "cancelled_transactions": [],
-      "price_gap": 17000,
-      "base_price_ratio": 130.09,
-      "base_vs_target_ratio": 76.87,
-      "drawdown_from_peak": -4.55
+      "price_gap": 15900.0,
+      "base_price_ratio": 128.14,
+      "base_vs_target_ratio": 78.04,
+      "drawdown_from_peak": -5.97
     },
     {
       "label": "대연혁신도시",
@@ -1865,22 +1881,22 @@
       "size": 59,
       "kind": "일반매매",
       "status": "거래 확인",
-      "count_12m": 62,
-      "count_30d": 1,
-      "count_90d": 13,
-      "median_30d": 70000,
-      "median_90d": 79400,
+      "count_12m": 63,
+      "count_30d": 2,
+      "count_90d": 14,
+      "median_30d": 71500.0,
+      "median_90d": 79200.0,
       "peak_12m": 83000,
       "latest_trade": {
         "date": "2026-12-06",
-        "amount": 70000,
-        "floor": 22,
+        "amount": 73000,
+        "floor": 2,
         "dong": "",
-        "area": 59.9865,
+        "area": 59.9069,
         "cancelled": false,
         "cancel_date": "",
         "right_type": "",
-        "first_seen": "2026-12-10",
+        "first_seen": "2026-12-16",
         "apt_name": "동래래미안아이파크"
       },
       "high_floor_count": 18,
@@ -1931,13 +1947,25 @@
           "median": 79400
         },
         "2026-12": {
-          "count": 1,
-          "median": 70000
+          "count": 2,
+          "median": 71500.0
         }
       },
       "cancelled_count": 6,
       "overlap_suspected_count": 5,
       "transactions": [
+        {
+          "date": "2026-12-06",
+          "amount": 73000,
+          "floor": 2,
+          "dong": "",
+          "area": 59.9069,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "first_seen": "2026-12-16",
+          "apt_name": "동래래미안아이파크"
+        },
         {
           "date": "2026-12-06",
           "amount": 70000,
@@ -2757,10 +2785,10 @@
           "apt_name": "동래래미안아이파크"
         }
       ],
-      "price_gap": 22900,
-      "base_price_ratio": 140.53,
-      "base_vs_target_ratio": 71.16,
-      "drawdown_from_peak": -4.34
+      "price_gap": 22700.0,
+      "base_price_ratio": 140.18,
+      "base_vs_target_ratio": 71.34,
+      "drawdown_from_peak": -4.58
     },
     {
       "label": "사직롯데캐슬더클래식",
