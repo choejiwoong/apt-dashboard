@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -113,12 +113,12 @@
           "date": "2026-10-14",
           "amount": 58500,
           "floor": 35,
-          "dong": "",
+          "dong": "106동",
           "area": 59.9694,
           "cancelled": false,
           "cancel_date": "",
           "right_type": "",
-          "first_seen": "2026-12-02",
+          "first_seen": "2026-12-17",
           "apt_name": "수영SKVIEW1단지"
         },
         {
@@ -532,21 +532,21 @@
       "kind": "일반매매",
       "status": "거래 확인",
       "count_12m": 18,
-      "count_30d": 0,
+      "count_30d": 1,
       "count_90d": 5,
-      "median_30d": null,
+      "median_30d": 98500,
       "median_90d": 97000,
       "peak_12m": 100000,
       "latest_trade": {
-        "date": "2026-11-14",
-        "amount": 89400,
-        "floor": 2,
-        "dong": "107",
+        "date": "2026-12-16",
+        "amount": 98500,
+        "floor": 17,
+        "dong": "",
         "area": 59.1813,
         "cancelled": false,
         "cancel_date": "",
         "right_type": "",
-        "first_seen": "2026-12-02",
+        "first_seen": "2026-12-17",
         "apt_name": "더샵남천프레스티지"
       },
       "high_floor_count": 6,
@@ -581,17 +581,33 @@
           "median": 94300
         },
         "2026-10": {
-          "count": 2,
-          "median": 97750.0
+          "count": 1,
+          "median": 97000
         },
         "2026-11": {
           "count": 2,
           "median": 94700.0
+        },
+        "2026-12": {
+          "count": 1,
+          "median": 98500
         }
       },
-      "cancelled_count": 2,
+      "cancelled_count": 3,
       "overlap_suspected_count": 2,
       "transactions": [
+        {
+          "date": "2026-12-16",
+          "amount": 98500,
+          "floor": 17,
+          "dong": "",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "first_seen": "2026-12-17",
+          "apt_name": "더샵남천프레스티지"
+        },
         {
           "date": "2026-11-14",
           "amount": 89400,
@@ -621,18 +637,6 @@
           "amount": 97000,
           "floor": 17,
           "dong": "107",
-          "area": 59.1813,
-          "cancelled": false,
-          "cancel_date": "",
-          "right_type": "",
-          "first_seen": "2026-12-02",
-          "apt_name": "더샵남천프레스티지"
-        },
-        {
-          "date": "2026-10-12",
-          "amount": 98500,
-          "floor": 17,
-          "dong": "",
           "area": 59.1813,
           "cancelled": false,
           "cancel_date": "",
@@ -811,6 +815,18 @@
       ],
       "cancelled_transactions": [
         {
+          "date": "2026-10-12",
+          "amount": 98500,
+          "floor": 17,
+          "dong": "",
+          "area": 59.1813,
+          "cancelled": true,
+          "cancel_date": "26.12.16",
+          "right_type": "",
+          "first_seen": "2026-12-17",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
           "date": "2026-09-05",
           "amount": 97500,
           "floor": 15,
@@ -847,10 +863,10 @@
       "kind": "일반매매",
       "status": "거래 확인",
       "count_12m": 36,
-      "count_30d": 2,
-      "count_90d": 7,
-      "median_30d": 105250.0,
-      "median_90d": 105000,
+      "count_30d": 1,
+      "count_90d": 6,
+      "median_30d": 105500,
+      "median_90d": 105000.0,
       "peak_12m": 107500,
       "latest_trade": {
         "date": "2026-12-08",
@@ -1353,7 +1369,7 @@
         }
       ],
       "cancelled_transactions": [],
-      "price_gap": 48500,
+      "price_gap": 48500.0,
       "base_price_ratio": 185.84,
       "base_vs_target_ratio": 53.81,
       "drawdown_from_peak": -2.33
@@ -2796,22 +2812,22 @@
       "size": 59,
       "kind": "일반매매",
       "status": "거래 확인",
-      "count_12m": 7,
+      "count_12m": 8,
       "count_30d": 0,
-      "count_90d": 1,
+      "count_90d": 2,
       "median_30d": null,
-      "median_90d": 90500,
+      "median_90d": 90250.0,
       "peak_12m": 90500,
       "latest_trade": {
-        "date": "2026-10-12",
-        "amount": 90500,
-        "floor": 29,
+        "date": "2026-11-16",
+        "amount": 90000,
+        "floor": 6,
         "dong": "",
         "area": 59.9024,
         "cancelled": false,
         "cancel_date": "",
         "right_type": "",
-        "first_seen": "2026-12-02",
+        "first_seen": "2026-12-17",
         "apt_name": "사직롯데캐슬더클래식"
       },
       "high_floor_count": 5,
@@ -2840,11 +2856,27 @@
         "2026-10": {
           "count": 1,
           "median": 90500
+        },
+        "2026-11": {
+          "count": 1,
+          "median": 90000
         }
       },
       "cancelled_count": 0,
       "overlap_suspected_count": 0,
       "transactions": [
+        {
+          "date": "2026-11-16",
+          "amount": 90000,
+          "floor": 6,
+          "dong": "",
+          "area": 59.9024,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "first_seen": "2026-12-17",
+          "apt_name": "사직롯데캐슬더클래식"
+        },
         {
           "date": "2026-10-12",
           "amount": 90500,
@@ -2931,10 +2963,10 @@
         }
       ],
       "cancelled_transactions": [],
-      "price_gap": 34000,
-      "base_price_ratio": 160.18,
-      "base_vs_target_ratio": 62.43,
-      "drawdown_from_peak": 0.0
+      "price_gap": 33750.0,
+      "base_price_ratio": 159.73,
+      "base_vs_target_ratio": 62.6,
+      "drawdown_from_peak": -0.28
     },
     {
       "label": "광안자이",
