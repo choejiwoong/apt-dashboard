@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -1815,12 +1815,12 @@
           "date": "2026-10-12",
           "amount": 82000,
           "floor": 30,
-          "dong": "",
+          "dong": "110",
           "area": 59.99,
           "cancelled": false,
           "cancel_date": "",
           "right_type": "",
-          "first_seen": "2026-12-02",
+          "first_seen": "2026-12-18",
           "apt_name": "대연힐스테이트푸르지오"
         },
         {
