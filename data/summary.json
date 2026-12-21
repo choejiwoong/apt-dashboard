@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -1899,9 +1899,9 @@
       "status": "거래 확인",
       "count_12m": 63,
       "count_30d": 2,
-      "count_90d": 14,
+      "count_90d": 13,
       "median_30d": 71500.0,
-      "median_90d": 79200.0,
+      "median_90d": 79400,
       "peak_12m": 83000,
       "latest_trade": {
         "date": "2026-12-06",
@@ -1916,7 +1916,7 @@
         "apt_name": "동래래미안아이파크"
       },
       "high_floor_count": 18,
-      "high_floor_median_90d": 79000,
+      "high_floor_median_90d": 79000.0,
       "monthly": {
         "2026-01": {
           "count": 14,
@@ -2801,10 +2801,10 @@
           "apt_name": "동래래미안아이파크"
         }
       ],
-      "price_gap": 22700.0,
-      "base_price_ratio": 140.18,
-      "base_vs_target_ratio": 71.34,
-      "drawdown_from_peak": -4.58
+      "price_gap": 22900,
+      "base_price_ratio": 140.53,
+      "base_vs_target_ratio": 71.16,
+      "drawdown_from_peak": -4.34
     },
     {
       "label": "사직롯데캐슬더클래식",
