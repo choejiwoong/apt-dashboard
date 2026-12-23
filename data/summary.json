@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -531,11 +531,11 @@
       "size": 59,
       "kind": "일반매매",
       "status": "거래 확인",
-      "count_12m": 18,
-      "count_30d": 1,
-      "count_90d": 5,
-      "median_30d": 98500,
-      "median_90d": 97000,
+      "count_12m": 19,
+      "count_30d": 2,
+      "count_90d": 6,
+      "median_30d": 84250.0,
+      "median_90d": 95650.0,
       "peak_12m": 100000,
       "latest_trade": {
         "date": "2026-12-16",
@@ -589,8 +589,8 @@
           "median": 94700.0
         },
         "2026-12": {
-          "count": 1,
-          "median": 98500
+          "count": 2,
+          "median": 84250.0
         }
       },
       "cancelled_count": 3,
@@ -606,6 +606,18 @@
           "cancel_date": "",
           "right_type": "",
           "first_seen": "2026-12-17",
+          "apt_name": "더샵남천프레스티지"
+        },
+        {
+          "date": "2026-12-03",
+          "amount": 70000,
+          "floor": 2,
+          "dong": "",
+          "area": 59.1813,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "first_seen": "2026-12-23",
           "apt_name": "더샵남천프레스티지"
         },
         {
@@ -851,10 +863,10 @@
           "apt_name": "더샵남천프레스티지"
         }
       ],
-      "price_gap": 40500,
-      "base_price_ratio": 171.68,
-      "base_vs_target_ratio": 58.25,
-      "drawdown_from_peak": -3.0
+      "price_gap": 39150.0,
+      "base_price_ratio": 169.29,
+      "base_vs_target_ratio": 59.07,
+      "drawdown_from_peak": -4.35
     },
     {
       "label": "대연푸르지오써밋",
@@ -864,9 +876,9 @@
       "status": "거래 확인",
       "count_12m": 36,
       "count_30d": 1,
-      "count_90d": 6,
+      "count_90d": 5,
       "median_30d": 105500,
-      "median_90d": 105000.0,
+      "median_90d": 105000,
       "peak_12m": 107500,
       "latest_trade": {
         "date": "2026-12-08",
@@ -1369,7 +1381,7 @@
         }
       ],
       "cancelled_transactions": [],
-      "price_gap": 48500.0,
+      "price_gap": 48500,
       "base_price_ratio": 185.84,
       "base_vs_target_ratio": 53.81,
       "drawdown_from_peak": -2.33
