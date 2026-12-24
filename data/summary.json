@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -137,12 +137,12 @@
           "date": "2026-10-09",
           "amount": 56500,
           "floor": 15,
-          "dong": "",
+          "dong": "102동",
           "area": 59.9164,
           "cancelled": false,
           "cancel_date": "",
           "right_type": "",
-          "first_seen": "2026-12-02",
+          "first_seen": "2026-12-24",
           "apt_name": "수영SKVIEW1단지"
         },
         {
