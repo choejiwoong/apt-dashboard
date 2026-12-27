@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
@@ -612,12 +612,12 @@
           "date": "2026-12-03",
           "amount": 70000,
           "floor": 2,
-          "dong": "",
+          "dong": "107",
           "area": 59.1813,
           "cancelled": false,
           "cancel_date": "",
           "right_type": "",
-          "first_seen": "2026-12-23",
+          "first_seen": "2026-12-27",
           "apt_name": "더샵남천프레스티지"
         },
         {
@@ -1911,9 +1911,9 @@
       "status": "거래 확인",
       "count_12m": 63,
       "count_30d": 2,
-      "count_90d": 13,
+      "count_90d": 12,
       "median_30d": 71500.0,
-      "median_90d": 79400,
+      "median_90d": 79200.0,
       "peak_12m": 83000,
       "latest_trade": {
         "date": "2026-12-06",
@@ -2813,10 +2813,10 @@
           "apt_name": "동래래미안아이파크"
         }
       ],
-      "price_gap": 22900,
-      "base_price_ratio": 140.53,
-      "base_vs_target_ratio": 71.16,
-      "drawdown_from_peak": -4.34
+      "price_gap": 22700.0,
+      "base_price_ratio": 140.18,
+      "base_vs_target_ratio": 71.34,
+      "drawdown_from_peak": -4.58
     },
     {
       "label": "사직롯데캐슬더클래식",
