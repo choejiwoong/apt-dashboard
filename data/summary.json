@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "period_start_month": "202601",
   "period_end_month": "202612",
   "unit": "만원",
   "reference": {
     "label": "수영SK뷰1단지",
     "purchase_price": 52700,
-    "median_90d": 56500,
-    "estimated_purchase_return_pct": 7.21
+    "median_90d": 55875.0,
+    "estimated_purchase_return_pct": 6.02
   },
   "sales": [
     {
@@ -16,26 +16,26 @@
       "size": 59,
       "kind": "일반매매",
       "status": "거래 확인",
-      "count_12m": 34,
-      "count_30d": 1,
-      "count_90d": 5,
-      "median_30d": 55250,
-      "median_90d": 56500,
+      "count_12m": 35,
+      "count_30d": 2,
+      "count_90d": 6,
+      "median_30d": 54975.0,
+      "median_90d": 55875.0,
       "peak_12m": 58500,
       "latest_trade": {
-        "date": "2026-12-07",
-        "amount": 55250,
-        "floor": 26,
+        "date": "2026-12-26",
+        "amount": 54700,
+        "floor": 35,
         "dong": "",
-        "area": 59.9642,
+        "area": 59.9164,
         "cancelled": false,
         "cancel_date": "",
         "right_type": "",
-        "first_seen": "2026-12-10",
+        "first_seen": "2026-12-29",
         "apt_name": "수영SKVIEW1단지"
       },
-      "high_floor_count": 11,
-      "high_floor_median_90d": 57000,
+      "high_floor_count": 12,
+      "high_floor_median_90d": 56125.0,
       "monthly": {
         "2026-01": {
           "count": 2,
@@ -78,13 +78,25 @@
           "median": 56750.0
         },
         "2026-12": {
-          "count": 1,
-          "median": 55250
+          "count": 2,
+          "median": 54975.0
         }
       },
       "cancelled_count": 2,
       "overlap_suspected_count": 2,
       "transactions": [
+        {
+          "date": "2026-12-26",
+          "amount": 54700,
+          "floor": 35,
+          "dong": "",
+          "area": 59.9164,
+          "cancelled": false,
+          "cancel_date": "",
+          "right_type": "",
+          "first_seen": "2026-12-29",
+          "apt_name": "수영SKVIEW1단지"
+        },
         {
           "date": "2026-12-07",
           "amount": 55250,
@@ -520,10 +532,10 @@
           "apt_name": "수영SKVIEW1단지"
         }
       ],
-      "price_gap": 0,
+      "price_gap": 0.0,
       "base_price_ratio": 100.0,
       "base_vs_target_ratio": 100.0,
-      "drawdown_from_peak": -3.42
+      "drawdown_from_peak": -4.49
     },
     {
       "label": "남천더샵프레스티지",
@@ -863,9 +875,9 @@
           "apt_name": "더샵남천프레스티지"
         }
       ],
-      "price_gap": 40500,
-      "base_price_ratio": 171.68,
-      "base_vs_target_ratio": 58.25,
+      "price_gap": 41125.0,
+      "base_price_ratio": 173.6,
+      "base_vs_target_ratio": 57.6,
       "drawdown_from_peak": -3.0
     },
     {
@@ -1381,9 +1393,9 @@
         }
       ],
       "cancelled_transactions": [],
-      "price_gap": 48500,
-      "base_price_ratio": 185.84,
-      "base_vs_target_ratio": 53.81,
+      "price_gap": 49125.0,
+      "base_price_ratio": 187.92,
+      "base_vs_target_ratio": 53.21,
       "drawdown_from_peak": -2.33
     },
     {
@@ -1755,9 +1767,9 @@
         }
       ],
       "cancelled_transactions": [],
-      "price_gap": 15900.0,
-      "base_price_ratio": 128.14,
-      "base_vs_target_ratio": 78.04,
+      "price_gap": 16525.0,
+      "base_price_ratio": 129.57,
+      "base_vs_target_ratio": 77.18,
       "drawdown_from_peak": -5.97
     },
     {
@@ -1898,9 +1910,9 @@
           "apt_name": "대연힐스테이트푸르지오"
         }
       ],
-      "price_gap": 21000.0,
-      "base_price_ratio": 137.17,
-      "base_vs_target_ratio": 72.9,
+      "price_gap": 21625.0,
+      "base_price_ratio": 138.7,
+      "base_vs_target_ratio": 72.1,
       "drawdown_from_peak": -5.49
     },
     {
@@ -2813,9 +2825,9 @@
           "apt_name": "동래래미안아이파크"
         }
       ],
-      "price_gap": 22700.0,
-      "base_price_ratio": 140.18,
-      "base_vs_target_ratio": 71.34,
+      "price_gap": 23325.0,
+      "base_price_ratio": 141.74,
+      "base_vs_target_ratio": 70.55,
       "drawdown_from_peak": -4.58
     },
     {
@@ -2975,9 +2987,9 @@
         }
       ],
       "cancelled_transactions": [],
-      "price_gap": 33750.0,
-      "base_price_ratio": 159.73,
-      "base_vs_target_ratio": 62.6,
+      "price_gap": 34375.0,
+      "base_price_ratio": 161.52,
+      "base_vs_target_ratio": 61.91,
       "drawdown_from_peak": -0.28
     },
     {
@@ -3077,9 +3089,9 @@
         }
       ],
       "cancelled_transactions": [],
-      "price_gap": 22500.0,
-      "base_price_ratio": 139.82,
-      "base_vs_target_ratio": 71.52,
+      "price_gap": 23125.0,
+      "base_price_ratio": 141.39,
+      "base_vs_target_ratio": 70.73,
       "drawdown_from_peak": -7.06
     }
   ],
